@@ -2,11 +2,14 @@ import json
 import sys
 from pathlib import Path
 
+
 # Thêm thư mục src/ vào sys.path để import trực tiếp từ package của dự án
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from vietnamese_regulation_rag.bm25_retriever import BM25Retriever
+from dense_retriever import DenseRetriever
+from bm25_retriever import BM25Retriever
+from hybrid_retriever import HybridRetriever
 
 DEV_PATH = ROOT / "data" / "eval" / "dev.jsonl"
 
@@ -37,7 +40,7 @@ def main() -> None:
     # Chỉ chấm retrieval trên các câu có đáp án trong tài liệu
     answerable = [r for r in eval_rows if r.get("answerable", False)]
 
-    retriever = BM25Retriever(ROOT / "data" / "processed" / "chunks.jsonl")
+    retriever = HybridRetriever(ROOT / "data" / "processed" / "chunks.jsonl")
     ks = [1, 3, 5, 10]
 
     recall_sums = {k: 0.0 for k in ks}
@@ -58,7 +61,7 @@ def main() -> None:
         by_type.setdefault(qtype, []).append(recall_at_k(retrieved_ids, gold_ids, 5))
 
     n = len(answerable)
-    print(f"=== BM25 Baseline on dev.jsonl ({n} answerable questions) ===")
+    print(f"=== Hybrid (BM25 + bge-m3 RRF) on dev.jsonl ({n} answerable questions) ===")
     for k in ks:
         print(f"  Recall@{k:<2}: {recall_sums[k] / n:.3f} | MRR@{k:<2}: {mrr_sums[k] / n:.3f}")
 
