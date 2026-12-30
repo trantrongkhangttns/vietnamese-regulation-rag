@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from dense_retriever import DenseRetriever
 from bm25_retriever import BM25Retriever
 from hybrid_retriever import HybridRetriever
+from reranker import RerankerRetriever
 
 DEV_PATH = ROOT / "data" / "eval" / "dev.jsonl"
 
@@ -40,7 +41,7 @@ def main() -> None:
     # Chỉ chấm retrieval trên các câu có đáp án trong tài liệu
     answerable = [r for r in eval_rows if r.get("answerable", False)]
 
-    retriever = HybridRetriever(ROOT / "data" / "processed" / "chunks.jsonl")
+    retriever = RerankerRetriever(ROOT / "data" / "processed" / "chunks.jsonl")
     ks = [1, 3, 5, 10]
 
     recall_sums = {k: 0.0 for k in ks}
@@ -61,7 +62,7 @@ def main() -> None:
         by_type.setdefault(qtype, []).append(recall_at_k(retrieved_ids, gold_ids, 5))
 
     n = len(answerable)
-    print(f"=== Hybrid (BM25 + bge-m3 RRF) on dev.jsonl ({n} answerable questions) ===")
+    print(f"=== Hybrid + Reranker (bge-reranker-v2-m3) on dev.jsonl ({n} answerable questions) ===")
     for k in ks:
         print(f"  Recall@{k:<2}: {recall_sums[k] / n:.3f} | MRR@{k:<2}: {mrr_sums[k] / n:.3f}")
 
