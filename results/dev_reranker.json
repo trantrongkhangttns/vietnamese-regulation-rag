@@ -1,0 +1,1301 @@
+{
+  "summary": {
+    "method": "reranker",
+    "n": 42,
+    "candidate_k": 20,
+    "latency_mean_ms": 445.65,
+    "latency_p95_ms": 495.49,
+    "metrics": {
+      "recall@1": {
+        "mean": 0.613,
+        "ci95": [
+          0.47,
+          0.744
+        ]
+      },
+      "mrr@1": {
+        "mean": 0.714,
+        "ci95": [
+          0.571,
+          0.857
+        ]
+      },
+      "recall@3": {
+        "mean": 0.814,
+        "ci95": [
+          0.7,
+          0.921
+        ]
+      },
+      "mrr@3": {
+        "mean": 0.794,
+        "ci95": [
+          0.675,
+          0.893
+        ]
+      },
+      "recall@5": {
+        "mean": 0.892,
+        "ci95": [
+          0.794,
+          0.97
+        ]
+      },
+      "mrr@5": {
+        "mean": 0.806,
+        "ci95": [
+          0.698,
+          0.901
+        ]
+      },
+      "recall@10": {
+        "mean": 0.956,
+        "ci95": [
+          0.888,
+          1.0
+        ]
+      },
+      "mrr@10": {
+        "mean": 0.812,
+        "ci95": [
+          0.708,
+          0.903
+        ]
+      }
+    }
+  },
+  "per_question": [
+    {
+      "id": "dev_001",
+      "type": "lookup",
+      "question": "Theo Sổ tay sinh viên CTUT, trường tổ chức xét tốt nghiệp định kỳ vào những tháng nào trong năm?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d012_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d012_p01",
+        "so_tay_sv_d014_p01",
+        "tt_01_d018_p01",
+        "tt_02_d043_p02",
+        "tt_01_d017_p01",
+        "tt_01_d026_p01",
+        "so_tay_sv_d019_p01",
+        "tt_02_d041_p02",
+        "so_tay_sv_d011_p01",
+        "so_tay_sv_d026_p01"
+      ],
+      "latency_ms": 416.06,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_002",
+      "type": "lookup",
+      "question": "Theo Sổ tay sinh viên CTUT, sinh viên có những điều kiện nào để được xin nghỉ học tạm thời và bảo lưu kết quả?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d013_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d013_p01",
+        "tt_01_d019_p01",
+        "tt_02_d014_p01",
+        "tt_01_d014_p01",
+        "tt_04_d008_p01",
+        "tt_01_d018_p01",
+        "so_tay_sv_d021_p01",
+        "so_tay_sv_d014_p01",
+        "tt_02_d015_p02",
+        "so_tay_sv_d012_p02"
+      ],
+      "latency_ms": 458.99,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_003",
+      "type": "lookup",
+      "question": "Quy chế đào tạo trình độ đại học có hiệu lực thi hành từ ngày nào và áp dụng cho những khóa nào?",
+      "gold_chunk_ids": [
+        "tt_01_d002_p01"
+      ],
+      "retrieved_ids": [
+        "tt_01_d002_p01",
+        "tt_05_d022_p01",
+        "tt_02_d002_p01",
+        "tt_08_d002_p01",
+        "tt_01_d004_p01",
+        "tt_04_d002_p01",
+        "tt_01_d003_p01",
+        "tt_05_d001_p01",
+        "tt_02_d055_p01",
+        "tt_02_d004_p01"
+      ],
+      "latency_ms": 398.52,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_004",
+      "type": "lookup",
+      "question": "Đối với đại học những hình thức nào được phép liên kết đào tạo và ngành nào không được liên kết?",
+      "gold_chunk_ids": [
+        "tt_01_d008_p01"
+      ],
+      "retrieved_ids": [
+        "tt_03_d001_p34",
+        "tt_01_d008_p01",
+        "tt_03_d001_p36",
+        "tt_01_d004_p01",
+        "tt_03_d001_p37",
+        "so_tay_sv_d018_p01",
+        "tt_05_d001_p01",
+        "tt_01_d023_p01",
+        "tt_02_d004_p01",
+        "tt_02_d052_p02"
+      ],
+      "latency_ms": 431.53,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_005",
+      "type": "lookup",
+      "question": "Quy chế đào tạo trình độ trung cấp, cao đẳng nhóm ngành đào tạo giáo viên có hiệu lực thi hành từ ngày nào?",
+      "gold_chunk_ids": [
+        "tt_02_d002_p01"
+      ],
+      "retrieved_ids": [
+        "tt_02_d002_p01",
+        "tt_01_d002_p01",
+        "tt_02_d055_p02",
+        "tt_02_d003_p01",
+        "tt_02_d055_p01",
+        "tt_02_d004_p01",
+        "tt_02_d048_p02",
+        "tt_02_d051_p01",
+        "tt_02_d001_p01",
+        "tt_05_d022_p01"
+      ],
+      "latency_ms": 391.23,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_006",
+      "type": "lookup",
+      "question": "Người học trình độ trung cấp, cao đẳng nhóm ngành đào tạo giáo viên sử dụng văn bằng, chứng chỉ giả sẽ bị xử lý thế nào?",
+      "gold_chunk_ids": [
+        "tt_02_d054_p01"
+      ],
+      "retrieved_ids": [
+        "tt_02_d054_p01",
+        "tt_02_d054_p02",
+        "tt_01_d024_p01",
+        "so_tay_sv_d019_p01",
+        "tt_02_d004_p01",
+        "tt_02_d003_p01",
+        "tt_02_d051_p01",
+        "tt_02_d051_p02",
+        "tt_02_d048_p03",
+        "tt_02_d049_p01"
+      ],
+      "latency_ms": 415.89,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_007",
+      "type": "lookup",
+      "question": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học được Quốc hội thông qua và có hiệu lực từ ngày nào?",
+      "gold_chunk_ids": [
+        "tt_03_d003_p01"
+      ],
+      "retrieved_ids": [
+        "tt_03_d001_p06",
+        "tt_03_d001_p42",
+        "tt_03_d001_p05",
+        "tt_03_d001_p20",
+        "tt_03_d001_p33",
+        "tt_03_d001_p32",
+        "tt_03_d001_p04",
+        "tt_03_d001_p35",
+        "tt_03_d001_p34",
+        "tt_03_d001_p02"
+      ],
+      "latency_ms": 451.8,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "recall@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "id": "dev_008",
+      "type": "lookup",
+      "question": "Các chức danh giảng viên gồm những chức danh nào và trình độ tối thiểu để giảng dạy đại học là gì?",
+      "gold_chunk_ids": [
+        "tt_03_d001_p41"
+      ],
+      "retrieved_ids": [
+        "tt_03_d001_p41",
+        "tt_05_d010_p01",
+        "tt_02_d008_p02",
+        "tt_02_d008_p01",
+        "tt_03_d001_p30",
+        "tt_03_d001_p02",
+        "tt_03_d001_p10",
+        "tt_01_d011_p02",
+        "tt_03_d001_p22",
+        "tt_05_d002_p01"
+      ],
+      "latency_ms": 467.46,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_009",
+      "type": "lookup",
+      "question": "Cơ cấu Hội đồng khen thưởng và kỷ luật sinh viên đại học hệ chính quy gồm những ai?",
+      "gold_chunk_ids": [
+        "tt_04_d015_p01"
+      ],
+      "retrieved_ids": [
+        "tt_04_d015_p01",
+        "tt_04_d013_p01",
+        "tt_04_d004_p01",
+        "tt_04_d011_p01",
+        "tt_03_d001_p07",
+        "tt_04_d010_p01",
+        "tt_04_d026_p01",
+        "tt_04_d023_p01",
+        "tt_03_d001_p10",
+        "tt_04_d018_p01"
+      ],
+      "latency_ms": 443.83,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_010",
+      "type": "lookup",
+      "question": "Ban cán sự lớp sinh viên và Ban cán sự lớp học phần khác nhau thế nào về cách hình thành?",
+      "gold_chunk_ids": [
+        "tt_04_d023_p01",
+        "tt_04_d024_p01"
+      ],
+      "retrieved_ids": [
+        "tt_04_d024_p01",
+        "tt_04_d023_p01",
+        "so_tay_sv_d006_p01",
+        "tt_04_d018_p01",
+        "tt_04_d020_p01",
+        "tt_04_d022_p01",
+        "so_tay_sv_d040_p01",
+        "so_tay_sv_d003_p02",
+        "tt_08_d015_p01",
+        "so_tay_sv_d006_p02"
+      ],
+      "latency_ms": 473.58,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_011",
+      "type": "lookup",
+      "question": "Thông tư quy định về chuẩn chương trình đào tạo các trình độ giáo dục đại học có áp dụng cho chương trình liên kết với nước ngoài cấp bằng nước ngoài không?",
+      "gold_chunk_ids": [
+        "tt_05_d001_p01"
+      ],
+      "retrieved_ids": [
+        "tt_05_d001_p01",
+        "tt_01_d004_p01",
+        "tt_03_d001_p36",
+        "tt_03_d001_p37",
+        "tt_03_d001_p33",
+        "tt_03_d001_p35",
+        "tt_01_d002_p01",
+        "tt_03_d001_p34",
+        "tt_05_d017_p02",
+        "tt_05_d012_p01"
+      ],
+      "latency_ms": 456.89,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_012",
+      "type": "lookup",
+      "question": "Sinh viên thuộc diện hưởng học bổng chính sách hoặc trợ cấp xã hội có được xét học bổng khuyến khích học tập không?",
+      "gold_chunk_ids": [
+        "tt_06_d002_p01"
+      ],
+      "retrieved_ids": [
+        "tt_06_d002_p01",
+        "so_tay_sv_d026_p01",
+        "tt_06_d002_p03",
+        "tt_04_d008_p02",
+        "tt_06_d002_p02",
+        "so_tay_sv_d021_p02",
+        "so_tay_sv_d027_p01",
+        "tt_06_d001_p02",
+        "so_tay_sv_d029_p01",
+        "tt_06_d001_p01"
+      ],
+      "latency_ms": 418.52,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_013",
+      "type": "lookup",
+      "question": "Theo Nghị định 81/2021/NĐ-CP, những đối tượng nào không phải đóng học phí?",
+      "gold_chunk_ids": [
+        "tt_07_d015_p01"
+      ],
+      "retrieved_ids": [
+        "tt_07_d015_p01",
+        "tt_07_d016_p01",
+        "tt_07_d037_p03",
+        "tt_07_d037_p07",
+        "tt_07_d037_p04",
+        "tt_07_d037_p10",
+        "tt_07_d037_p05",
+        "tt_07_d037_p06",
+        "tt_07_d023_p02",
+        "tt_07_d017_p02"
+      ],
+      "latency_ms": 478.94,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_014",
+      "type": "lookup",
+      "question": "Người học có quyền khiếu nại lên ai nếu thấy việc đánh giá điểm rèn luyện chưa chính xác?",
+      "gold_chunk_ids": [
+        "tt_08_d018_p01"
+      ],
+      "retrieved_ids": [
+        "tt_08_d018_p01",
+        "so_tay_sv_d043_p01",
+        "tt_08_d014_p01",
+        "so_tay_sv_d038_p01",
+        "so_tay_sv_d039_p01",
+        "tt_08_d013_p01",
+        "so_tay_sv_d030_p01",
+        "tt_04_d016_p01",
+        "tt_08_d015_p01",
+        "so_tay_sv_d040_p01"
+      ],
+      "latency_ms": 362.06,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_015",
+      "type": "numeric_rule",
+      "question": "Theo Sổ tay sinh viên CTUT, tối đa bao nhiêu phần trăm tổng khối lượng chương trình đào tạo được thực hiện bằng hình thức dạy học trực tuyến?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d006_p03"
+      ],
+      "retrieved_ids": [
+        "tt_01_d011_p01",
+        "so_tay_sv_d006_p03",
+        "tt_05_d007_p01",
+        "so_tay_sv_d002_p02",
+        "tt_01_d007_p01",
+        "tt_01_d005_p01",
+        "so_tay_sv_d002_p01",
+        "so_tay_sv_d004_p01",
+        "tt_07_d011_p04",
+        "so_tay_sv_d007_p01"
+      ],
+      "latency_ms": 427.16,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_016",
+      "type": "numeric_rule",
+      "question": "Sinh viên CTUT khóa chuyển tiếp phải đóng học phí chậm nhất bao nhiêu ngày trước khi bắt đầu học kỳ?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d005_p02"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d005_p02",
+        "so_tay_sv_d005_p01",
+        "so_tay_sv_d013_p01",
+        "tt_07_d022_p03",
+        "tt_02_d012_p01",
+        "tt_02_d055_p01",
+        "tt_01_d010_p01",
+        "tt_02_d033_p03",
+        "so_tay_sv_d026_p01",
+        "tt_07_d022_p05"
+      ],
+      "latency_ms": 355.33,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_017",
+      "type": "numeric_rule",
+      "question": "Theo Sổ tay sinh viên CTUT, mức học bổng khuyến khích học tập loại Xuất sắc và loại Giỏi bằng bao nhiêu lần mức học bổng loại Khá?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d029_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d029_p01",
+        "tt_06_d002_p02",
+        "so_tay_sv_d028_p01",
+        "tt_06_d001_p01",
+        "tt_01_d013_p02",
+        "so_tay_sv_d026_p01",
+        "so_tay_sv_d027_p01",
+        "tt_06_d002_p03",
+        "tt_04_d010_p01",
+        "so_tay_sv_d023_p01"
+      ],
+      "latency_ms": 454.19,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_018",
+      "type": "numeric_rule",
+      "question": "Điểm học phần đại học xếp loại A, B, C, D, F tương ứng với những khoảng điểm số nào trên thang điểm 10?",
+      "gold_chunk_ids": [
+        "tt_01_d012_p02"
+      ],
+      "retrieved_ids": [
+        "tt_02_d033_p02",
+        "tt_02_d033_p04",
+        "tt_01_d013_p01",
+        "tt_02_d032_p01",
+        "so_tay_sv_d008_p01",
+        "so_tay_sv_d007_p02",
+        "tt_01_d013_p02",
+        "so_tay_sv_d007_p03",
+        "tt_01_d012_p02",
+        "tt_02_d033_p03"
+      ],
+      "latency_ms": 424.67,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "recall@10": 1.0,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "id": "dev_019",
+      "type": "numeric_rule",
+      "question": "Sinh viên đủ điều kiện tốt nghiệp được cấp bằng trong thời hạn bao lâu?",
+      "gold_chunk_ids": [
+        "tt_01_d017_p01"
+      ],
+      "retrieved_ids": [
+        "tt_01_d017_p01",
+        "so_tay_sv_d012_p01",
+        "tt_02_d027_p01",
+        "so_tay_sv_d012_p02",
+        "tt_01_d018_p01",
+        "tt_02_d026_p02",
+        "so_tay_sv_d017_p01",
+        "tt_02_d045_p01",
+        "tt_02_d009_p01",
+        "tt_03_d001_p37"
+      ],
+      "latency_ms": 404.72,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_020",
+      "type": "numeric_rule",
+      "question": "Trong đào tạo trình độ trung cấp, cao đẳng nhóm ngành giáo viên, điều kiện tối thiểu về chuyên cần và điểm kiểm tra để được dự thi kết thúc học phần là gì?",
+      "gold_chunk_ids": [
+        "tt_02_d020_p01"
+      ],
+      "retrieved_ids": [
+        "tt_02_d047_p01",
+        "tt_02_d047_p02",
+        "tt_02_d051_p01",
+        "tt_02_d007_p01",
+        "tt_02_d004_p01",
+        "tt_02_d008_p02",
+        "tt_02_d020_p01",
+        "tt_02_d049_p01",
+        "tt_02_d026_p01",
+        "tt_02_d048_p03"
+      ],
+      "latency_ms": 452.6,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "recall@10": 1.0,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "id": "dev_021",
+      "type": "numeric_rule",
+      "question": "Hội đồng trường của trường đại học công lập phải có tối thiểu bao nhiêu thành viên và nhiệm kỳ kéo dài bao lâu?",
+      "gold_chunk_ids": [
+        "tt_03_d001_p10",
+        "tt_03_d001_p12"
+      ],
+      "retrieved_ids": [
+        "tt_03_d001_p10",
+        "tt_03_d001_p12",
+        "tt_03_d001_p22",
+        "tt_03_d001_p13",
+        "tt_03_d001_p24",
+        "tt_03_d001_p08",
+        "tt_03_d001_p18",
+        "tt_03_d001_p17",
+        "tt_03_d001_p11",
+        "tt_03_d001_p07"
+      ],
+      "latency_ms": 491.48,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_022",
+      "type": "numeric_rule",
+      "question": "Quyết định kỷ luật khiển trách và cảnh cáo sinh viên sẽ đương nhiên chấm dứt hiệu lực sau bao nhiêu tháng nếu không tái phạm?",
+      "gold_chunk_ids": [
+        "tt_04_d014_p01"
+      ],
+      "retrieved_ids": [
+        "tt_04_d014_p01",
+        "so_tay_sv_d025_p01",
+        "so_tay_sv_d024_p01",
+        "tt_04_d012_p01",
+        "tt_04_d026_p01",
+        "tt_04_d026_p02",
+        "so_tay_sv_d043_p01",
+        "so_tay_sv_d014_p01",
+        "so_tay_sv_d038_p01",
+        "tt_08_d013_p01"
+      ],
+      "latency_ms": 478.34,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_023",
+      "type": "numeric_rule",
+      "question": "Khối lượng học tập tối thiểu của chương trình đại học, thạc sĩ và tiến sĩ là bao nhiêu tín chỉ?",
+      "gold_chunk_ids": [
+        "tt_05_d007_p01"
+      ],
+      "retrieved_ids": [
+        "tt_05_d007_p01",
+        "tt_05_d008_p02",
+        "tt_02_d029_p01",
+        "tt_02_d006_p02",
+        "so_tay_sv_d003_p04",
+        "tt_05_d022_p01",
+        "so_tay_sv_d002_p02",
+        "tt_05_d006_p01",
+        "tt_01_d005_p02",
+        "tt_03_d001_p33"
+      ],
+      "latency_ms": 431.38,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_024",
+      "type": "numeric_rule",
+      "question": "Trường đại học công lập và ngoài công lập phải trích tối thiểu bao nhiêu phần trăm nguồn thu học phí cho quỹ học bổng khuyến khích học tập?",
+      "gold_chunk_ids": [
+        "tt_06_d002_p03"
+      ],
+      "retrieved_ids": [
+        "tt_06_d002_p03",
+        "tt_06_d001_p01",
+        "tt_06_d002_p02",
+        "tt_06_d002_p01",
+        "tt_06_d001_p02",
+        "tt_03_d001_p43",
+        "so_tay_sv_d027_p01",
+        "so_tay_sv_d029_p01",
+        "so_tay_sv_d026_p01",
+        "tt_07_d012_p05"
+      ],
+      "latency_ms": 433.92,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_025",
+      "type": "numeric_rule",
+      "question": "Theo Nghị định 81/2021/NĐ-CP, sinh viên phải nộp hồ sơ xin miễn, giảm học phí trong thời hạn bao nhiêu ngày làm việc kể từ ngày khai giảng?",
+      "gold_chunk_ids": [
+        "tt_07_d022_p03"
+      ],
+      "retrieved_ids": [
+        "tt_07_d022_p03",
+        "tt_07_d022_p05",
+        "tt_07_d022_p04",
+        "tt_07_d037_p05",
+        "tt_07_d037_p07",
+        "tt_07_d037_p08",
+        "tt_07_d037_p06",
+        "tt_07_d037_p10",
+        "tt_07_d037_p03",
+        "tt_07_d022_p02"
+      ],
+      "latency_ms": 495.49,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_026",
+      "type": "numeric_rule",
+      "question": "Thang điểm tối đa của từng nội dung đánh giá kết quả rèn luyện (ý thức học tập, nội quy, hoạt động xã hội, công dân, công tác lớp/thành tích) là bao nhiêu?",
+      "gold_chunk_ids": [
+        "tt_08_d007_p01",
+        "tt_08_d008_p01",
+        "tt_08_d009_p01",
+        "tt_08_d010_p01",
+        "tt_08_d011_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d031_p01",
+        "tt_08_d006_p01",
+        "tt_08_d011_p01",
+        "so_tay_sv_d036_p01",
+        "so_tay_sv_d030_p01",
+        "so_tay_sv_d034_p01",
+        "tt_08_d009_p01",
+        "so_tay_sv_d038_p01",
+        "tt_08_d012_p01",
+        "so_tay_sv_d037_p01"
+      ],
+      "latency_ms": 388.0,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.2,
+      "mrr@3": 0.3333333333333333,
+      "recall@5": 0.2,
+      "mrr@5": 0.3333333333333333,
+      "recall@10": 0.4,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "id": "dev_027",
+      "type": "paraphrase",
+      "question": "Ở CTUT nếu rớt một môn bắt buộc thì mình có phải học lại môn đó không, và điểm lần sau có đè lên điểm cũ không?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d007_p03"
+      ],
+      "retrieved_ids": [
+        "tt_02_d031_p01",
+        "tt_02_d020_p02",
+        "so_tay_sv_d003_p02",
+        "so_tay_sv_d007_p03",
+        "tt_02_d020_p01",
+        "tt_02_d037_p01",
+        "tt_02_d046_p01",
+        "tt_02_d033_p03",
+        "tt_01_d018_p01",
+        "tt_02_d043_p02"
+      ],
+      "latency_ms": 451.32,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "recall@5": 1.0,
+      "mrr@5": 0.25,
+      "recall@10": 1.0,
+      "mrr@10": 0.25
+    },
+    {
+      "id": "dev_028",
+      "type": "paraphrase",
+      "question": "Mình lỡ đăng ký môn rồi mà quên đóng tiền đúng hạn thì nhà trường có hủy lớp của mình không?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d005_p02"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d005_p02",
+        "so_tay_sv_d005_p01",
+        "so_tay_sv_d014_p01",
+        "tt_02_d030_p01",
+        "tt_01_d010_p01",
+        "so_tay_sv_d006_p01",
+        "tt_04_d026_p02",
+        "so_tay_sv_d027_p01",
+        "tt_02_d054_p01",
+        "tt_07_d009_p02"
+      ],
+      "latency_ms": 440.45,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_029",
+      "type": "paraphrase",
+      "question": "Học đại học mà nhờ bạn đi thi hộ thì bị phạt nặng cỡ nào, tái phạm lần hai có bị đuổi học luôn không?",
+      "gold_chunk_ids": [
+        "tt_01_d024_p01"
+      ],
+      "retrieved_ids": [
+        "tt_02_d054_p01",
+        "tt_01_d024_p01",
+        "so_tay_sv_d019_p01",
+        "tt_04_d026_p01",
+        "tt_04_d012_p01",
+        "tt_04_d009_p01",
+        "so_tay_sv_d022_p01",
+        "so_tay_sv_d014_p01",
+        "so_tay_sv_d024_p01",
+        "tt_04_d014_p01"
+      ],
+      "latency_ms": 473.93,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_030",
+      "type": "paraphrase",
+      "question": "Nếu mình muốn học thêm một bằng đại học nữa song song với ngành hiện tại thì năm nhất có đăng ký được chưa?",
+      "gold_chunk_ids": [
+        "tt_01_d022_p01"
+      ],
+      "retrieved_ids": [
+        "tt_01_d022_p01",
+        "tt_01_d023_p01",
+        "so_tay_sv_d017_p01",
+        "so_tay_sv_d018_p01",
+        "tt_01_d022_p02",
+        "tt_01_d010_p01",
+        "tt_03_d001_p34",
+        "tt_02_d016_p01",
+        "so_tay_sv_d016_p01",
+        "tt_02_d055_p01"
+      ],
+      "latency_ms": 453.34,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_031",
+      "type": "paraphrase",
+      "question": "Mình học cao đẳng sư phạm mà bị trượt một môn thi tốt nghiệp thì được thi lại tối đa bao nhiêu lần?",
+      "gold_chunk_ids": [
+        "tt_02_d043_p02"
+      ],
+      "retrieved_ids": [
+        "tt_02_d043_p02",
+        "tt_02_d020_p01",
+        "tt_02_d009_p02",
+        "tt_02_d024_p03",
+        "tt_02_d041_p01",
+        "tt_02_d024_p01",
+        "tt_02_d020_p02",
+        "tt_01_d018_p01",
+        "tt_06_d002_p02",
+        "tt_02_d040_p01"
+      ],
+      "latency_ms": 399.07,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_032",
+      "type": "paraphrase",
+      "question": "Sinh viên có được phép hút thuốc, uống bia rượu trong khuôn viên trường hoặc chia sẻ bài viết bôi nhọ trên mạng xã hội không?",
+      "gold_chunk_ids": [
+        "tt_04_d009_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d022_p01",
+        "tt_04_d009_p01",
+        "so_tay_sv_d043_p01",
+        "tt_04_d026_p02",
+        "so_tay_sv_d024_p01",
+        "tt_04_d012_p01",
+        "tt_04_d004_p01",
+        "tt_04_d026_p01",
+        "tt_04_d026_p03",
+        "so_tay_sv_d019_p01"
+      ],
+      "latency_ms": 507.93,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_033",
+      "type": "paraphrase",
+      "question": "Chương trình học ở trường đại học có bắt buộc phải rà soát lại sau một khoảng thời gian không, hay giữ nguyên mãi?",
+      "gold_chunk_ids": [
+        "tt_05_d019_p01"
+      ],
+      "retrieved_ids": [
+        "tt_03_d001_p39",
+        "tt_05_d016_p01",
+        "tt_01_d004_p01",
+        "tt_05_d019_p01",
+        "tt_03_d001_p38",
+        "tt_03_d001_p31",
+        "so_tay_sv_d038_p01",
+        "tt_02_d055_p01",
+        "tt_03_d001_p33",
+        "so_tay_sv_d002_p01"
+      ],
+      "latency_ms": 450.89,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "recall@5": 1.0,
+      "mrr@5": 0.25,
+      "recall@10": 1.0,
+      "mrr@10": 0.25
+    },
+    {
+      "id": "dev_034",
+      "type": "paraphrase",
+      "question": "Học bổng khuyến khích ở trường đại học một năm học sinh viên được nhận mấy tháng tiền?",
+      "gold_chunk_ids": [
+        "tt_06_d002_p02"
+      ],
+      "retrieved_ids": [
+        "tt_06_d002_p02",
+        "tt_06_d001_p02",
+        "tt_06_d001_p01",
+        "so_tay_sv_d029_p01",
+        "so_tay_sv_d026_p01",
+        "tt_06_d002_p03",
+        "tt_06_d002_p01",
+        "so_tay_sv_d027_p01",
+        "so_tay_sv_d025_p01",
+        "tt_07_d023_p03"
+      ],
+      "latency_ms": 448.89,
+      "recall@1": 1.0,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_035",
+      "type": "paraphrase",
+      "question": "Nếu mình thuộc diện chính sách nhưng bị ở lại lớp hoặc phải học lại một môn thì có được miễn giảm tiền học cho lần học lại đó không?",
+      "gold_chunk_ids": [
+        "tt_07_d023_p03"
+      ],
+      "retrieved_ids": [
+        "tt_07_d023_p02",
+        "tt_07_d023_p03",
+        "tt_07_d017_p02",
+        "tt_07_d037_p05",
+        "tt_07_d023_p01",
+        "tt_02_d015_p01",
+        "tt_07_d016_p01",
+        "tt_07_d017_p01",
+        "tt_02_d020_p02",
+        "tt_02_d015_p02"
+      ],
+      "latency_ms": 498.35,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_036",
+      "type": "paraphrase",
+      "question": "Nếu kỳ nào mình cũng bị điểm rèn luyện thấp dưới trung bình hai học kỳ liên tiếp thì có bị cho nghỉ học không?",
+      "gold_chunk_ids": [
+        "tt_08_d017_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d042_p01",
+        "tt_08_d017_p01",
+        "so_tay_sv_d014_p01",
+        "so_tay_sv_d009_p01",
+        "tt_08_d013_p01",
+        "so_tay_sv_d038_p01",
+        "tt_02_d035_p01",
+        "tt_01_d014_p01",
+        "so_tay_sv_d030_p01",
+        "tt_01_d019_p01"
+      ],
+      "latency_ms": 423.53,
+      "recall@1": 0.0,
+      "mrr@1": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.5,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "recall@10": 1.0,
+      "mrr@10": 0.5
+    },
+    {
+      "id": "dev_037",
+      "type": "multi_hop",
+      "question": "Một sinh viên CTUT có điểm trung bình tích lũy 3,65 (loại Xuất sắc) và điểm rèn luyện 88 điểm (không bị kỷ luật, đăng ký 16 tín chỉ, không có điểm thi dưới 5) thì được xét học bổng loại nào và mức tiền dự kiến gấp mấy lần loại Khá?",
+      "gold_chunk_ids": [
+        "so_tay_sv_d037_p01",
+        "so_tay_sv_d027_p01",
+        "so_tay_sv_d028_p01",
+        "so_tay_sv_d029_p01"
+      ],
+      "retrieved_ids": [
+        "so_tay_sv_d029_p01",
+        "tt_06_d002_p02",
+        "so_tay_sv_d028_p01",
+        "so_tay_sv_d023_p01",
+        "so_tay_sv_d027_p01",
+        "tt_04_d010_p01",
+        "so_tay_sv_d026_p01",
+        "tt_01_d013_p02",
+        "tt_06_d002_p03",
+        "tt_01_d018_p01"
+      ],
+      "latency_ms": 469.3,
+      "recall@1": 0.25,
+      "mrr@1": 1.0,
+      "recall@3": 0.5,
+      "mrr@3": 1.0,
+      "recall@5": 0.75,
+      "mrr@5": 1.0,
+      "recall@10": 0.75,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_038",
+      "type": "multi_hop",
+      "question": "So sánh điều kiện bị hạ hạng tốt nghiệp (từ Xuất sắc/Giỏi xuống một mức) do học lại giữa quy định đại học và quy định cao đẳng/trung cấp sư phạm?",
+      "gold_chunk_ids": [
+        "tt_01_d018_p01",
+        "tt_02_d037_p01"
+      ],
+      "retrieved_ids": [
+        "tt_01_d018_p01",
+        "so_tay_sv_d012_p02",
+        "tt_02_d046_p01",
+        "tt_02_d037_p01",
+        "tt_02_d034_p01",
+        "tt_02_d004_p01",
+        "tt_02_d002_p01",
+        "tt_02_d039_p01",
+        "tt_02_d051_p02",
+        "tt_02_d024_p01"
+      ],
+      "latency_ms": 491.56,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 0.5,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_039",
+      "type": "multi_hop",
+      "question": "Nếu một sinh viên đại học chính quy bị kỷ luật mức cảnh cáo thì sau bao lâu quyết định kỷ luật hết hiệu lực, và trong thời gian đang bị cảnh cáo đó điểm rèn luyện tối đa được xếp loại gì?",
+      "gold_chunk_ids": [
+        "tt_04_d014_p01",
+        "tt_08_d013_p01"
+      ],
+      "retrieved_ids": [
+        "tt_04_d014_p01",
+        "so_tay_sv_d025_p01",
+        "tt_08_d013_p01",
+        "so_tay_sv_d038_p01",
+        "tt_04_d012_p01",
+        "so_tay_sv_d030_p01",
+        "so_tay_sv_d024_p01",
+        "tt_01_d018_p01",
+        "so_tay_sv_d014_p01",
+        "tt_02_d034_p01"
+      ],
+      "latency_ms": 455.7,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_040",
+      "type": "multi_hop",
+      "question": "Sự khác nhau về cách tính ngưỡng cảnh báo học tập dựa trên số tín chỉ nợ/không đạt giữa quy chế đại học và quy chế cao đẳng/trung cấp sư phạm là gì?",
+      "gold_chunk_ids": [
+        "tt_01_d014_p01",
+        "tt_02_d035_p01"
+      ],
+      "retrieved_ids": [
+        "tt_01_d014_p01",
+        "so_tay_sv_d009_p01",
+        "tt_01_d015_p01",
+        "tt_02_d035_p01",
+        "tt_06_d002_p02",
+        "tt_02_d002_p01",
+        "tt_02_d004_p01",
+        "tt_01_d013_p01",
+        "tt_02_d032_p01",
+        "tt_02_d024_p01"
+      ],
+      "latency_ms": 444.27,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 0.5,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_041",
+      "type": "multi_hop",
+      "question": "Chương trình đào tạo thạc sĩ cần tối thiểu bao nhiêu tín chỉ, và nếu theo định hướng nghiên cứu thì khối lượng nghiên cứu khoa học (gồm luận văn và đồ án/dự án/chuyên đề) chiếm bao nhiêu tín chỉ?",
+      "gold_chunk_ids": [
+        "tt_05_d007_p01",
+        "tt_05_d008_p02"
+      ],
+      "retrieved_ids": [
+        "tt_05_d008_p02",
+        "tt_05_d007_p01",
+        "tt_05_d008_p01",
+        "tt_05_d006_p01",
+        "tt_03_d001_p33",
+        "tt_05_d010_p01",
+        "so_tay_sv_d003_p04",
+        "tt_02_d006_p02",
+        "so_tay_sv_d007_p01",
+        "so_tay_sv_d003_p02"
+      ],
+      "latency_ms": 480.21,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 1.0,
+      "mrr@3": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "id": "dev_042",
+      "type": "multi_hop",
+      "question": "Trường đại học công lập chưa tự chủ và đã tự bảo đảm chi thường xuyên, chi đầu tư khác nhau thế nào về mức trần học phí khối ngành Công nghệ thông tin năm học 2021-2022, và một năm học được thu tối đa mấy tháng?",
+      "gold_chunk_ids": [
+        "tt_07_d012_p02",
+        "tt_07_d013_p01"
+      ],
+      "retrieved_ids": [
+        "tt_07_d012_p02",
+        "tt_07_d012_p04",
+        "tt_07_d032_p01",
+        "tt_07_d011_p01",
+        "tt_07_d011_p02",
+        "tt_07_d009_p01",
+        "tt_07_d013_p01",
+        "tt_07_d008_p01",
+        "tt_07_d033_p01",
+        "tt_03_d001_p43"
+      ],
+      "latency_ms": 525.76,
+      "recall@1": 0.5,
+      "mrr@1": 1.0,
+      "recall@3": 0.5,
+      "mrr@3": 1.0,
+      "recall@5": 0.5,
+      "mrr@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 1.0
+    }
+  ]
+}
